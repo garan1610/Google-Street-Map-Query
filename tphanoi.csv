@@ -1,0 +1,127 @@
+﻿STT,Mã tỉnh (BNV),Tên tỉnh/TP mới,Mã tỉnh (TMS),Mã Quận huyện TMS (cũ) CQT đã rà soát,Tên Quận huyện TMS (cũ),Số tự tăng,Mã phường/xã mới ,Tên Phường/Xã mới
+1,01,Thành phố Hà Nội,101,10105,Quận Hoàn Kiếm,1,10105001,Phường Hoàn Kiếm
+2,01,Thành phố Hà Nội,101,10105,Quận Hoàn Kiếm,2,10105002,Phường Cửa Nam
+3,01,Thành phố Hà Nội,101,10101,Quận Ba Đình,3,10101003,Phường Ba Đình
+4,01,Thành phố Hà Nội,101,10101,Quận Ba Đình,4,10101004,Phường Ngọc Hà
+5,01,Thành phố Hà Nội,101,10101,Quận Ba Đình,5,10101005,Phường Giảng Võ
+6,01,Thành phố Hà Nội,101,10107,Quận Hai Bà Trưng,6,10107006,Phường Hai Bà Trưng
+7,01,Thành phố Hà Nội,101,10107,Quận Hai Bà Trưng,7,10107007,Phường Vĩnh Tuy
+8,01,Thành phố Hà Nội,101,10107,Quận Hai Bà Trưng,8,10107008,Phường Bạch Mai
+9,01,Thành phố Hà Nội,101,10109,Quận Đống Đa,9,10109009,Phường Đống Đa
+10,01,Thành phố Hà Nội,101,10109,Quận Đống Đa,10,10109010,Phường Kim Liên
+11,01,Thành phố Hà Nội,101,10109,Quận Đống Đa,11,10109011,Phường Văn Miếu - Quốc Tử Giám
+12,01,Thành phố Hà Nội,101,10109,Quận Đống Đa,12,10109012,Phường Láng
+13,01,Thành phố Hà Nội,101,10109,Quận Đống Đa,13,10109013,Phường Ô Chợ Dừa
+14,01,Thành phố Hà Nội,101,10103,Quận Tây Hồ,14,10103014,Phường Hồng Hà
+15,01,Thành phố Hà Nội,101,10108,Quận Hoàng Mai,15,10108015,Phường Lĩnh Nam
+16,01,Thành phố Hà Nội,101,10108,Quận Hoàng Mai,16,10108016,Phường Hoàng Mai
+17,01,Thành phố Hà Nội,101,10108,Quận Hoàng Mai,17,10108017,Phường Vĩnh Hưng
+18,01,Thành phố Hà Nội,101,10108,Quận Hoàng Mai,18,10108018,Phường Tương Mai
+19,01,Thành phố Hà Nội,101,10108,Quận Hoàng Mai,19,10108019,Phường Định Công
+20,01,Thành phố Hà Nội,101,10123,Huyện Thanh Trì,20,10123020,Phường Hoàng Liệt
+21,01,Thành phố Hà Nội,101,10108,Quận Hoàng Mai,21,10108021,Phường Yên Sở
+22,01,Thành phố Hà Nội,101,10111,Quận Thanh Xuân,22,10111022,Phường Thanh Xuân
+23,01,Thành phố Hà Nội,101,10111,Quận Thanh Xuân,23,10111023,Phường Khương Đình
+24,01,Thành phố Hà Nội,101,10111,Quận Thanh Xuân,24,10111024,Phường Phương Liệt
+25,01,Thành phố Hà Nội,101,10113,Quận Cầu Giấy,25,10113025,Phường Cầu Giấy
+26,01,Thành phố Hà Nội,101,10113,Quận Cầu Giấy,26,10113026,Phường Nghĩa Đô
+27,01,Thành phố Hà Nội,101,10113,Quận Cầu Giấy,27,10113027,Phường Yên Hoà
+28,01,Thành phố Hà Nội,101,10103,Quận Tây Hồ,28,10103028,Phường Tây Hồ
+29,01,Thành phố Hà Nội,101,10157,Quận Bắc Từ Liêm,29,10157029,Phường Phú Thượng
+30,01,Thành phố Hà Nội,101,10157,Quận Bắc Từ Liêm,30,10157030,Phường Tây Tựu
+31,01,Thành phố Hà Nội,101,10157,Quận Bắc Từ Liêm,31,10157031,Phường Phú Diễn
+32,01,Thành phố Hà Nội,101,10157,Quận Bắc Từ Liêm,32,10157032,Phường Xuân Đỉnh
+33,01,Thành phố Hà Nội,101,10157,Quận Bắc Từ Liêm,33,10157033,Phường Đông Ngạc
+34,01,Thành phố Hà Nội,101,10157,Quận Bắc Từ Liêm,34,10157034,Phường Thượng Cát
+35,01,Thành phố Hà Nội,101,10155,Quận Nam Từ Liêm,35,10155035,Phường Từ Liêm
+36,01,Thành phố Hà Nội,101,10155,Quận Nam Từ Liêm,36,10155036,Phường Xuân Phương
+37,01,Thành phố Hà Nội,101,10155,Quận Nam Từ Liêm,37,10155037,Phường Tây Mỗ
+38,01,Thành phố Hà Nội,101,10155,Quận Nam Từ Liêm,38,10155038,Phường Đại Mỗ
+39,01,Thành phố Hà Nội,101,10106,Quận Long Biên,39,10106039,Phường Long Biên
+40,01,Thành phố Hà Nội,101,10106,Quận Long Biên,40,10106040,Phường Bồ Đề
+41,01,Thành phố Hà Nội,101,10106,Quận Long Biên,41,10106041,Phường Việt Hưng
+42,01,Thành phố Hà Nội,101,10106,Quận Long Biên,42,10106042,Phường Phúc Lợi
+43,01,Thành phố Hà Nội,101,10127,Quận Hà Đông,43,10127043,Phường Hà Đông
+44,01,Thành phố Hà Nội,101,10127,Quận Hà Đông,44,10127044,Phường Dương Nội
+45,01,Thành phố Hà Nội,101,10127,Quận Hà Đông,45,10127045,Phường Yên Nghĩa
+46,01,Thành phố Hà Nội,101,10127,Quận Hà Đông,46,10127046,Phường Phú Lương
+47,01,Thành phố Hà Nội,101,10127,Quận Hà Đông,47,10127047,Phường Kiến Hưng
+48,01,Thành phố Hà Nội,101,10123,Huyện Thanh Trì,48,10123048,Xã Thanh Trì
+49,01,Thành phố Hà Nội,101,10123,Huyện Thanh Trì,49,10123049,Xã Đại Thanh
+50,01,Thành phố Hà Nội,101,10123,Huyện Thanh Trì,50,10123050,Xã Nam Phù
+51,01,Thành phố Hà Nội,101,10123,Huyện Thanh Trì,51,10123051,Xã Ngọc Hồi
+52,01,Thành phố Hà Nội,101,10123,Huyện Thanh Trì,52,10123052,Phường Thanh Liệt
+53,01,Thành phố Hà Nội,101,10143,Huyện Thường Tín,53,10143053,Xã Thượng Phúc
+54,01,Thành phố Hà Nội,101,10143,Huyện Thường Tín,54,10143054,Xã Thường Tín
+55,01,Thành phố Hà Nội,101,10143,Huyện Thường Tín,55,10143055,Xã Chương Dương
+56,01,Thành phố Hà Nội,101,10143,Huyện Thường Tín,56,10143056,Xã Hồng Vân
+57,01,Thành phố Hà Nội,101,10149,Huyện Phú Xuyên,57,10149057,Xã Phú Xuyên
+58,01,Thành phố Hà Nội,101,10149,Huyện Phú Xuyên,58,10149058,Xã Phượng Dực
+59,01,Thành phố Hà Nội,101,10149,Huyện Phú Xuyên,59,10149059,Xã Chuyên Mỹ
+60,01,Thành phố Hà Nội,101,10149,Huyện Phú Xuyên,60,10149060,Xã Đại Xuyên
+61,01,Thành phố Hà Nội,101,10141,Huyện Thanh Oai,61,10141061,Xã Thanh Oai
+62,01,Thành phố Hà Nội,101,10141,Huyện Thanh Oai,62,10141062,Xã Bình Minh
+63,01,Thành phố Hà Nội,101,10141,Huyện Thanh Oai,63,10141063,Xã Tam Hưng
+64,01,Thành phố Hà Nội,101,10141,Huyện Thanh Oai,64,10141064,Xã Dân Hoà
+65,01,Thành phố Hà Nội,101,10147,Huyện Ứng Hoà,65,10147065,Xã Vân Đình
+66,01,Thành phố Hà Nội,101,10147,Huyện Ứng Hoà,66,10147066,Xã Ứng Thiên
+67,01,Thành phố Hà Nội,101,10147,Huyện Ứng Hoà,67,10147067,Xã Hoà Xá
+68,01,Thành phố Hà Nội,101,10147,Huyện Ứng Hoà,68,10147068,Xã Ứng Hoà
+69,01,Thành phố Hà Nội,101,10145,Huyện Mỹ Đức,69,10145069,Xã Mỹ Đức
+70,01,Thành phố Hà Nội,101,10145,Huyện Mỹ Đức,70,10145070,Xã Hồng Sơn
+71,01,Thành phố Hà Nội,101,10145,Huyện Mỹ Đức,71,10145071,Xã Phúc Sơn
+72,01,Thành phố Hà Nội,101,10145,Huyện Mỹ Đức,72,10145072,Xã Hương Sơn
+73,01,Thành phố Hà Nội,101,10153,Huyện Chương Mỹ,73,10153073,Phường Chương Mỹ
+74,01,Thành phố Hà Nội,101,10153,Huyện Chương Mỹ,74,10153074,Xã Phú Nghĩa
+75,01,Thành phố Hà Nội,101,10153,Huyện Chương Mỹ,75,10153075,Xã Xuân Mai
+76,01,Thành phố Hà Nội,101,10153,Huyện Chương Mỹ,76,10153076,Xã Trần Phú
+77,01,Thành phố Hà Nội,101,10153,Huyện Chương Mỹ,77,10153077,Xã Hoà Phú
+78,01,Thành phố Hà Nội,101,10153,Huyện Chương Mỹ,78,10153078,Xã Quảng Bị
+79,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,79,10151079,Xã Minh Châu
+80,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,80,10151080,Xã Quảng Oai
+81,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,81,10151081,Xã Vật Lại
+82,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,82,10151082,Xã Cổ Đô
+83,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,83,10151083,Xã Bất Bạt
+84,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,84,10151084,Xã Suối Hai
+85,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,85,10151085,Xã Ba Vì
+86,01,Thành phố Hà Nội,101,10151,Huyện Ba Vì,86,10151086,Xã Yên Bài
+87,01,Thành phố Hà Nội,101,10129,Thị xã Sơn Tây,87,10129087,Phường Sơn Tây
+88,01,Thành phố Hà Nội,101,10129,Thị xã Sơn Tây,88,10129088,Phường Tùng Thiện
+89,01,Thành phố Hà Nội,101,10129,Thị xã Sơn Tây,89,10129089,Xã Đoài Phương
+90,01,Thành phố Hà Nội,101,10131,Huyện Phúc Thọ,90,10131090,Xã Phúc Thọ
+91,01,Thành phố Hà Nội,101,10131,Huyện Phúc Thọ,91,10131091,Xã Phúc Lộc
+92,01,Thành phố Hà Nội,101,10131,Huyện Phúc Thọ,92,10131092,Xã Hát Môn
+93,01,Thành phố Hà Nội,101,10135,Huyện Thạch Thất,93,10135093,Xã Thạch Thất
+94,01,Thành phố Hà Nội,101,10135,Huyện Thạch Thất,94,10135094,Xã Hạ Bằng
+95,01,Thành phố Hà Nội,101,10135,Huyện Thạch Thất,95,10135095,Xã Tây Phương
+96,01,Thành phố Hà Nội,101,10135,Huyện Thạch Thất,96,10135096,Xã Hoà Lạc
+97,01,Thành phố Hà Nội,101,10135,Huyện Thạch Thất,97,10135097,Xã Yên Xuân
+98,01,Thành phố Hà Nội,101,10139,Huyện Quốc Oai,98,10139098,Xã Quốc Oai
+99,01,Thành phố Hà Nội,101,10139,Huyện Quốc Oai,99,10139099,Xã Hưng Đạo
+100,01,Thành phố Hà Nội,101,10139,Huyện Quốc Oai,100,10139100,Xã Kiều Phú
+101,01,Thành phố Hà Nội,101,10139,Huyện Quốc Oai,101,10139101,Xã Phú Cát
+102,01,Thành phố Hà Nội,101,10137,Huyện Hoài Đức,102,10137102,Xã Hoài Đức
+103,01,Thành phố Hà Nội,101,10137,Huyện Hoài Đức,103,10137103,Xã Dương Hoà
+104,01,Thành phố Hà Nội,101,10137,Huyện Hoài Đức,104,10137104,Xã Sơn Đồng
+105,01,Thành phố Hà Nội,101,10137,Huyện Hoài Đức,105,10137105,Xã An Khánh
+106,01,Thành phố Hà Nội,101,10133,Huyện Đan Phượng,106,10133106,Xã Đan Phượng
+107,01,Thành phố Hà Nội,101,10133,Huyện Đan Phượng,107,10133107,Xã Ô Diên
+108,01,Thành phố Hà Nội,101,10133,Huyện Đan Phượng,108,10133108,Xã Liên Minh
+109,01,Thành phố Hà Nội,101,10119,Huyện Gia Lâm,109,10119109,Xã Gia Lâm
+110,01,Thành phố Hà Nội,101,10119,Huyện Gia Lâm,110,10119110,Xã Thuận An
+111,01,Thành phố Hà Nội,101,10119,Huyện Gia Lâm,111,10119111,Xã Bát Tràng
+112,01,Thành phố Hà Nội,101,10119,Huyện Gia Lâm,112,10119112,Xã Phù Đổng
+113,01,Thành phố Hà Nội,101,10117,Huyện Đông Anh,113,10117113,Xã Thư Lâm
+114,01,Thành phố Hà Nội,101,10117,Huyện Đông Anh,114,10117114,Xã Đông Anh
+115,01,Thành phố Hà Nội,101,10117,Huyện Đông Anh,115,10117115,Xã Phúc Thịnh
+116,01,Thành phố Hà Nội,101,10117,Huyện Đông Anh,116,10117116,Xã Thiên Lộc
+117,01,Thành phố Hà Nội,101,10117,Huyện Đông Anh,117,10117117,Xã Vĩnh Thanh
+118,01,Thành phố Hà Nội,101,10125,Huyện Mê Linh,118,10125118,Xã Mê Linh
+119,01,Thành phố Hà Nội,101,10125,Huyện Mê Linh,119,10125119,Xã Yên Lãng
+120,01,Thành phố Hà Nội,101,10125,Huyện Mê Linh,120,10125120,Xã Tiến Thắng
+121,01,Thành phố Hà Nội,101,10125,Huyện Mê Linh,121,10125121,Xã Quang Minh
+122,01,Thành phố Hà Nội,101,10115,Huyện Sóc Sơn,122,10115122,Xã Sóc Sơn
+123,01,Thành phố Hà Nội,101,10115,Huyện Sóc Sơn,123,10115123,Xã Đa Phúc
+124,01,Thành phố Hà Nội,101,10115,Huyện Sóc Sơn,124,10115124,Xã Nội Bài
+125,01,Thành phố Hà Nội,101,10115,Huyện Sóc Sơn,125,10115125,Xã Trung Giã
+126,01,Thành phố Hà Nội,101,10115,Huyện Sóc Sơn,126,10115126,Xã Kim Anh
